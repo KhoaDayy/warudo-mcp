@@ -23,7 +23,7 @@ jobs:
       released: ${{ steps.rp.outputs.releases_created }}
       tag: ${{ steps.rp.outputs['mcp-server--tag_name'] }}
     steps:
-      - uses: googleapis/release-please-action@v4
+      - uses: googleapis/release-please-action@v5
         id: rp
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN || secrets.GITHUB_TOKEN }}
